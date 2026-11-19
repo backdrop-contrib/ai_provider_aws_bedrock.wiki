@@ -1,5 +1,3 @@
-## AI Provider AWS Bedrock
-
 Use foundation models hosted in Amazon Bedrock from Backdrop. Match a model to the job, such as drafting text, analyzing an image, or creating embeddings for semantic search.
 
 ## Set up Backdrop
